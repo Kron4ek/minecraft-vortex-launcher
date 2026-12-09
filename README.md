@@ -1,3 +1,6 @@
+#### This repository has been archived in favor of https://github.com/Kron4ek/minecraft-vortex-launcher-ng
+#### No further development will take place here.
+
 ## Vortex Minecraft Launcher
 
 Fast, lightweight and easy to use Minecraft launcher. Natively available for Windows and Linux.
